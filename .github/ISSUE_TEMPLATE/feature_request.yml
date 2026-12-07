@@ -1,0 +1,38 @@
+name: Feature request
+description: Usulkan fitur atau peningkatan
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih atas usulan Anda. Jelaskan kebutuhan dan konteks penggunaannya.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Masalah yang ingin diselesaikan
+      description: Apa kebutuhan atau masalah yang mendasari usulan ini?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Usulan solusi
+      description: Jelaskan solusi yang Anda bayangkan.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatif yang dipertimbangkan
+  - type: textarea
+    id: context
+    attributes:
+      label: Konteks tambahan
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Konfirmasi
+      options:
+        - label: Saya sudah mencari issue serupa.
+          required: true
